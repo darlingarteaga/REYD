@@ -1,0 +1,699 @@
+/* ==========================================================================
+   VARIABLES Y CONFIGURACIÓN GENERAL (LÍNEA REYD - GOLD & NEÓN)
+   ========================================================================== */
+:root {
+  --primary-color: #ccff00;      /* Verde Neón Deportivo */
+  --primary-hover: #b3e600;
+  --gold-color: #d4af37;         /* Dorado Royale para detalles del Logo REYD */
+  --secondary-color: #00f0ff;    /* Cyan Eléctrico */
+  --dark-bg: #0b0f19;           /* Azul muy oscuro */
+  --card-bg: #151c2e;           /* Fondo de Tarjetas */
+  --accent-gray: #1f293d;
+  --text-main: #ffffff;
+  --text-muted: #a0aec0;
+  --font-title: 'Titillium Web', 'Montserrat', sans-serif;
+  --font-body: 'Montserrat', sans-serif;
+  --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  --glow: 0 0 20px rgba(204, 255, 0, 0.4);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--dark-bg);
+  color: var(--text-main);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   INTEGRACIÓN PROFESIONAL DEL LOGO REYD
+   ========================================================================== */
+.logo-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-img {
+  height: 52px;
+  width: auto;
+  border-radius: 6px;
+  box-shadow: 0 0 12px rgba(212, 175, 55, 0.3);
+  transition: var(--transition);
+  background-color: #f7f4ef; /* Oculta suavemente bordes si es imagen cuadrada */
+  padding: 2px;
+}
+
+.logo-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 18px rgba(204, 255, 0, 0.5);
+}
+
+.logo-img-footer {
+  height: 60px;
+  width: auto;
+  border-radius: 6px;
+  background-color: #f7f4ef;
+  padding: 3px;
+  margin-bottom: 10px;
+}
+
+/* Logo Fallback (En caso de que no esté cargada la imagen) */
+.logo-fallback {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.crown-icon {
+  color: var(--gold-color);
+  font-size: 1.6rem;
+  filter: drop-shadow(0 0 5px rgba(212, 175, 55, 0.5));
+}
+
+.logo-text {
+  font-family: var(--font-title);
+  font-size: 1.8rem;
+  font-weight: 900;
+  font-style: italic;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+.logo-text span {
+  color: var(--primary-color);
+}
+
+.brand-slogan {
+  font-size: 0.75rem !important;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--gold-color) !important;
+  margin-top: 5px !important;
+  margin-bottom: 10px;
+}
+
+/* ==========================================================================
+   BOTONES Y COMPONENTES
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 28px;
+  font-family: var(--font-title);
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: #000;
+  box-shadow: var(--glow);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-3px);
+  box-shadow: 0 0 30px rgba(204, 255, 0, 0.7);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--text-main);
+  border: 2px solid var(--accent-gray);
+}
+
+.btn-secondary:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.btn-outline {
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+  background: transparent;
+  padding: 8px 18px;
+  font-size: 0.85rem;
+}
+
+.btn-outline:hover {
+  background-color: var(--primary-color);
+  color: #000;
+}
+
+.btn-large {
+  padding: 18px 36px;
+  font-size: 1.1rem;
+}
+
+/* ==========================================================================
+   ENCABEZADO / NAVEGACIÓN
+   ========================================================================== */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(11, 15, 25, 0.95);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 12px 0;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-link {
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  transition: var(--transition);
+  position: relative;
+}
+
+.nav-link:hover {
+  color: var(--primary-color);
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--primary-color);
+  transition: var(--transition);
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* ==========================================================================
+   HERO SECTION
+   ========================================================================== */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 80px;
+  background: linear-gradient(135deg, #0b0f19 0%, #172136 100%);
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -20%;
+  right: -10%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(204,255,0,0.12) 0%, rgba(0,0,0,0) 70%);
+  border-radius: 50%;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(212, 175, 55, 0.1);
+  color: var(--gold-color);
+  border: 1px solid var(--gold-color);
+  padding: 6px 16px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.hero-title {
+  font-family: var(--font-title);
+  font-size: 3.8rem;
+  font-weight: 900;
+  line-height: 1.1;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.hero-title .highlight {
+  color: transparent;
+  -webkit-text-stroke: 1px var(--primary-color);
+  text-shadow: var(--glow);
+}
+
+.hero-subtitle {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  margin-bottom: 35px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* ==========================================================================
+   CARACTERÍSTICAS
+   ========================================================================== */
+.features {
+  padding: 80px 0;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.feature-card {
+  background-color: var(--card-bg);
+  padding: 30px;
+  border-radius: 8px;
+  border-bottom: 3px solid transparent;
+  transition: var(--transition);
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  border-bottom-color: var(--gold-color);
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  color: var(--gold-color);
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  font-family: var(--font-title);
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   CATÁLOGO DE PRODUCTOS
+   ========================================================================== */
+.products {
+  padding: 100px 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-title {
+  font-family: var(--font-title);
+  font-size: 2.8rem;
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: 1px;
+}
+
+.section-title span {
+  color: var(--primary-color);
+}
+
+.section-subtitle {
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.product-card {
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: var(--transition);
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow);
+  border-color: rgba(204, 255, 0, 0.3);
+}
+
+.product-image {
+  position: relative;
+  height: 280px;
+  background-color: var(--accent-gray);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.product-tag {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background-color: var(--primary-color);
+  color: #000;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 3px;
+  text-transform: uppercase;
+  z-index: 2;
+}
+
+.placeholder-jersey {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+
+.product-card:hover .placeholder-jersey {
+  transform: scale(1.1);
+}
+
+.jersey-1 {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+}
+
+.jersey-2 {
+  background: linear-gradient(135deg, #000000 0%, #434343 100%);
+}
+
+.jersey-3 {
+  background: linear-gradient(135deg, #870000 0%, #190a05 100%);
+}
+
+.jersey-pattern {
+  font-size: 6rem;
+  color: rgba(255, 255, 255, 0.15);
+}
+
+.product-info {
+  padding: 25px;
+}
+
+.category {
+  font-size: 0.8rem;
+  color: var(--secondary-color);
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.product-title {
+  font-family: var(--font-title);
+  font-size: 1.4rem;
+  margin: 5px 0 10px;
+}
+
+.product-desc {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+.product-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 15px;
+}
+
+.price {
+  font-family: var(--font-title);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.price small {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.btn-icon {
+  background-color: rgba(204, 255, 0, 0.1);
+  color: var(--primary-color);
+  padding: 8px 15px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-icon:hover {
+  background-color: var(--primary-color);
+  color: #000;
+}
+
+/* ==========================================================================
+   CTA BANNER
+   ========================================================================== */
+.cta-banner {
+  background: linear-gradient(90deg, #151c2e 0%, #0b0f19 100%);
+  border-top: 1px solid rgba(204, 255, 0, 0.2);
+  border-bottom: 1px solid rgba(204, 255, 0, 0.2);
+  padding: 80px 0;
+  text-align: center;
+  position: relative;
+}
+
+.cta-content h2 {
+  font-family: var(--font-title);
+  font-size: 2.8rem;
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+.cta-content p {
+  color: var(--text-muted);
+  max-width: 600px;
+  margin: 0 auto 30px;
+  font-size: 1.1rem;
+}
+
+/* ==========================================================================
+   PIE DE PÁGINA (FOOTER)
+   ========================================================================== */
+.footer {
+  background-color: #05070c;
+  padding-top: 70px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 50px;
+  margin-bottom: 50px;
+  align-items: center;
+}
+
+.footer-brand p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.footer-quote-box {
+  background-color: var(--card-bg);
+  padding: 30px;
+  border-radius: 8px;
+  border-left: 4px solid var(--gold-color);
+  position: relative;
+}
+
+.quote-icon {
+  font-size: 2rem;
+  color: rgba(212, 175, 55, 0.2);
+  position: absolute;
+  top: 15px;
+  right: 20px;
+}
+
+.motivational-quote {
+  font-style: italic;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #e2e8f0;
+  margin-bottom: 10px;
+}
+
+.quote-author {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--gold-color);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.footer-bottom {
+  background-color: #020305;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  border-top: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+/* ==========================================================================
+   BOTÓN FLOTANTE WHATSAPP
+   ========================================================================== */
+.whatsapp-float {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  background-color: #25d366;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
+  z-index: 9999;
+  transition: var(--transition);
+  animation: pulse 2s infinite;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  background-color: #20ba5a;
+}
+
+.whatsapp-tooltip {
+  position: absolute;
+  right: 70px;
+  background-color: #151c2e;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: var(--transition);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.whatsapp-float:hover .whatsapp-tooltip {
+  opacity: 1;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+/* ==========================================================================
+   RESPONSIVO (MEDIA QUERIES)
+   ========================================================================== */
+@media (max-width: 900px) {
+  .hero-title {
+    font-size: 2.8rem;
+  }
+  
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav {
+    display: none;
+  }
+  
+  .hero-title {
+    font-size: 2.2rem;
+  }
+  
+  .hero-buttons {
+    flex-direction: column;
+  }
+  
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .whatsapp-float {
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    font-size: 26px;
+  }
+}

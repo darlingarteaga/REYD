@@ -1,12 +1,213 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Diseño y Venta de camisetas deportivas</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REYD | Diseño y Venta de Camisetas Deportivas</title>
+  <!-- Tipografías de Google Fonts: Montserrat y Titillium Web -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Titillium+Web:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+  <!-- Íconos de Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+  <!-- Encabezado / Navegación -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="logo-brand">
+        <!-- Puedes usar tu imagen de logo directamente (asegúrate de guardarla como logo.jpg o logo.png) -->
+        <img src="logo.jpg" alt="REYD Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        
+        <!-- Marcador vectorial de respaldo en caso no cargue la imagen -->
+        <div class="logo-fallback" style="display:none;">
+          <div class="crown-icon"><i class="fa-solid fa-crown"></i></div>
+          <span class="logo-text">REY<span>D</span></span>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#productos" class="nav-link">Colección</a>
+        <a href="#servicios" class="nav-link">Personalización</a>
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+      </nav>
+
+      <a href="https://wa.me/51986822646?text=Hola%20REYD,%20deseo%20cotizar%20camisetas%20deportivas" target="_blank" class="btn btn-outline">
+        <i class="fa-solid fa-pen-ruler"></i> Cotizar Ahora
+      </a>
+    </div>
+  </header>
+
+  <!-- Sección Hero -->
+  <section id="inicio" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="badge"><i class="fa-solid fa-crown"></i> Polos que definen tu estilo</span>
+      <h1 class="hero-title">VISUALIZA TU PASIÓN, <br><span class="highlight">DOMINA LA CANCHA</span></h1>
+      <p class="hero-subtitle">Diseñamos y confeccionamos camisetas deportivas de alto rendimiento y estilo premium para equipos, clubes y deportistas exigentes.</p>
+      <div class="hero-buttons">
+        <a href="https://wa.me/51986822646?text=Hola%20REYD,%20quiero%20diseñar%20un%20uniforme%20para%20mi%20equipo" target="_blank" class="btn btn-primary">
+          <i class="fa-brands fa-whatsapp"></i> Diseña Tu Uniforme
+        </a>
+        <a href="#productos" class="btn btn-secondary">Ver Catálogo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Características / Servicios -->
+  <section id="servicios" class="features">
+    <div class="container features-grid">
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-shirt"></i></div>
+        <h3>Telas Transpirables</h3>
+        <p>Tecnología Dry-Fit de secado rápido para máximo confort durante el juego.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-palette"></i></div>
+        <h3>Diseño 100% Personalizado</h3>
+        <p>Creamos el patrón, colores y escudos exactos según la identidad de tu equipo.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-print"></i></div>
+        <h3>Sublimación Premium</h3>
+        <p>Impresión digital directa en la tela que no se desvanece ni se agrieta jamás.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+        <h3>Envíos a Todo el Perú</h3>
+        <p>Entrega puntual de tus pedidos directo a tu ciudad con total garantía.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catálogo de Productos -->
+  <section id="productos" class="products">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">COLECCIÓN <span>REYD</span></h2>
+        <p class="section-subtitle">Modelos destacados listos para personalizar con tu nombre, número y auspiciadores</p>
+      </div>
+
+      <div class="products-grid">
+        <!-- Producto 1 -->
+        <article class="product-card">
+          <div class="product-image">
+            <span class="product-tag">Top Ventas</span>
+            <div class="placeholder-jersey jersey-1">
+              <i class="fa-solid fa-shield-halved jersey-pattern"></i>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="category">Fútbol / Futsal</span>
+            <h3 class="product-title">Edición Pro Venom</h3>
+            <p class="product-desc">Diseño geométrico con degradado dinámico y ajuste ergonómico.</p>
+            <div class="product-footer">
+              <span class="price">S/ 45.00 <small>/ unidad</small></span>
+              <a href="https://wa.me/51986822646?text=Hola%20REYD,%20me%20interesa%20la%20camiseta%20Edición%20Pro%20Venom" target="_blank" class="btn-icon">
+                <i class="fa-brands fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 2 -->
+        <article class="product-card">
+          <div class="product-image">
+            <span class="product-tag">Nuevo</span>
+            <div class="placeholder-jersey jersey-2">
+              <i class="fa-solid fa-bolt jersey-pattern"></i>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="category">Running / Béisbol</span>
+            <h3 class="product-title">Camiseta Cyber Strike</h3>
+            <p class="product-desc">Líneas futuristas de alta visibilidad con paneles de malla lateral.</p>
+            <div class="product-footer">
+              <span class="price">S/ 50.00 <small>/ unidad</small></span>
+              <a href="https://wa.me/51986822646?text=Hola%20REYD,%20me%20interesa%20la%20camiseta%20Cyber%20Strike" target="_blank" class="btn-icon">
+                <i class="fa-brands fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 3 -->
+        <article class="product-card">
+          <div class="product-image">
+            <span class="product-tag">Clásico</span>
+            <div class="placeholder-jersey jersey-3">
+              <i class="fa-solid fa-crown jersey-pattern"></i>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="category">Básquetbol / Vóley</span>
+            <h3 class="product-title">Camiseta Titan Gold</h3>
+            <p class="product-desc">Estilo imponente con detalles dorados en sublimación de alta densidad.</p>
+            <div class="product-footer">
+              <span class="price">S/ 48.00 <small>/ unidad</small></span>
+              <a href="https://wa.me/51986822646?text=Hola%20REYD,%20me%20interesa%20la%20camiseta%20Titan%20Gold" target="_blank" class="btn-icon">
+                <i class="fa-brands fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Llamado a la Acción -->
+  <section class="cta-banner">
+    <div class="container cta-content">
+      <h2>¿TIENES UN DISEÑO EN MENTE?</h2>
+      <p>Envíanos tu boceto, idea o logotipo y nosotros creamos la muestra digital totalmente gratis.</p>
+      <a href="https://wa.me/51986822646?text=Hola%20REYD,%20tengo%20un%20diseño%20en%20mente%20y%20quiero%20una%20muestra%20digital" target="_blank" class="btn btn-primary btn-large">
+        <i class="fa-brands fa-whatsapp"></i> Enviar Mi Idea por WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- Pie de Página -->
+  <footer id="nosotros" class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a href="#" class="logo-brand">
+          <img src="logo.jpg" alt="REYD Logo" class="logo-img-footer" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="logo-fallback" style="display:none;">
+            <div class="crown-icon"><i class="fa-solid fa-crown"></i></div>
+            <span class="logo-text">REY<span>D</span></span>
+          </div>
+        </a>
+        <p class="brand-slogan"></p>
+        <p>Especialistas en indumentaria deportiva personalizada de alto rendimiento.</p>
+      </div>
+
+      <div class="footer-quote-box">
+        <i class="fa-solid fa-quote-left quote-icon"></i>
+        <blockquote class="motivational-quote">
+          "Cada camiseta cuenta una historia de esfuerzo, disciplina y victoria. Viste tu pasión, entra a la cancha con orgullo y deja que tu talento hable por ti."
+        </blockquote>
+        <span class="quote-author">— POLOS QUE DEFINEN TU ESTILO</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 REYD - Diseño y Venta de Camisetas Deportivas. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón Flotante de WhatsApp Directo -->
+  <a href="https://wa.me/51986822646?text=Hola%20REYD,%20vengo%20desde%20su%20sitio%20web%20y%20deseo%20mayor%20información" 
+     class="whatsapp-float" 
+     target="_blank" 
+     aria-label="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">¡Escríbenos ahora!</span>
+  </a>
+
 </body>
 </html>
